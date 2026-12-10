@@ -1,0 +1,17 @@
+{
+  "featureConfig": {
+    "tranfac.sensor.accelerometer.horizontal": "",
+    "tranfac.sensor.gyroscope.horizontal": "",
+    "tranfac.usb.charge.rfc": "",
+    "tranfac.other.mono_led.flash": "",
+    "tranfac.audio.speaker.num": "2",
+    "tranfac.audio.mic.num": "2",
+    "tranfac.usb.charge.reverse_c2c": "",
+    "tranfac.usb.charge.reverse": "10",
+    "tranfac.camera.dummy.front": "",
+    "tranfac.camera.dummy.yuv_index": "2",
+    "tranfac.camera.flashlight.front": "",
+    "tranfac.connect.gps": "",
+    "tranfac.connect.fm": ""
+  }
+}
